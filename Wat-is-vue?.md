@@ -1,0 +1,1 @@
+Deze pagina gaat over mijn interpretatie van wat VUE is.
