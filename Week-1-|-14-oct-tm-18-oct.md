@@ -55,7 +55,7 @@ De pitches waren korte presentaties waar je globaal het idee aan de opdrachtgeve
 
 
 ### Verder met **Vue**
-Na de pitch hadden we weer tijd om te werken aan de webapp. Tijdens tech had ik in mijn app routing gemaakt maar in vue gaat dat net iets anders. Dit komt omdat Vue in basis een one page framework is. Op moment dat de gebruiker navigeert herlaad de pagina niet, maar worden er nieuwe components geactiveerd. Ik heb een handige oplossing gevonden om de routing in Vue te maken. Dit valt te lezen op de pagina [Functies in mijn app - Routing](#). Verder ben ik bezig geweest met het kijken van tutorials van Vue.
+Na de pitch hadden we weer tijd om te werken aan de webapp. Tijdens tech had ik in mijn app routing gemaakt maar in vue gaat dat net iets anders. Dit komt omdat Vue in basis een one page framework is. Op moment dat de gebruiker navigeert herlaad de pagina niet, maar worden er nieuwe components geactiveerd. Ik heb een handige oplossing gevonden om de routing in Vue te maken. Dit valt te lezen op de pagina [Documentatie - Routing](#). Verder ben ik bezig geweest met het kijken van tutorials van Vue.
 
 
 ### SparQl presentatie
