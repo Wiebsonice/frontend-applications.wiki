@@ -71,7 +71,7 @@ Ik heb als eerste me bezig gehouden met het ophalen van data. Met het voorbeeld 
 ### Data bewerken en gelijk trekken clientside JS
 Bepaalde waarden die je binnen haalt uit de database zal niet gelijk zijn of werkend zijn. Zo liep ik tegen een probleem aan met de url van de afbeeldingen. Deze waren geformatteerd in een url die een `http` protocol had, en daar stonden geen foto's. Deze afbeeldingen waren wel te vinden op het `https` protocol. Dus ik moet voordat ik de data aan een data variabele assignd, deze bewerken en zo aanpassen dat de url wel werkt. Dit kan je doen met de `replace` functie.  
 
-Ook had ik de hoogte van de boeddha beelden nodig. Helaas was dit in 6 verschillende manieren gedefineerd. Dus ik moest al die prefixes ook bewerken voordat ik hem aan een data variabele assign. Meer over dit en de http fix voor de images zijn hier te lezen [Documentatie - Data bewerken clientside](#).
+Ook had ik de hoogte van de boeddha beelden nodig. Helaas was dit in 6 verschillende manieren gedefineerd. Dus ik moest al die prefixes ook bewerken voordat ik hem aan een data variabele assign. Meer over dit en de http fix voor de images zijn hier te lezen [Documentatie - Data bewerken clientside](https://github.com/Wiebsonice/frontend-applications/wiki/Documentatie-%7C-Data-bewerken-clientside).
 
 ## Vrijdag 18-10
 bla bla bla
