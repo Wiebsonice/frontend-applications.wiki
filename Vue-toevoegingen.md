@@ -1,1 +1,0 @@
-Hier lees je de toevoegingen die ik heb gemaakt aan Vue en hoe deze werken
