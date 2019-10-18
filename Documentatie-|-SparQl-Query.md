@@ -51,6 +51,8 @@ SELECT * WHERE {
 
          # Als laatste wilde ik de Afbeelding url
          ?cho edm:isShownBy ?img .
+
+  # Als laatste geef ik het een limiet omdat ik op moment niet meer data nodig heb.
 } limit 50
 ```
 
