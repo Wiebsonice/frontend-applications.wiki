@@ -20,8 +20,8 @@ Kort gezegd is het de taal die we gebruiken om data uit een **RDF-database** te 
                ?cho edm:isShownBy ?img .
            } limit 50
 ```
-
-** Hoe is deze query opgebouwd? **
+  
+**Hoe is deze query opgebouwd?**  
 We beginnen met een aantal prefixes die het zoeken op bepaalde data makkelijker en overzichtelijker maken. Deze prefixes zijn eigenlijk een stukje url die verwijzen naar wat voor soort datawaarde we zoeken bij het schrijven van een query
 ```sparql
 PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
@@ -30,9 +30,9 @@ PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
             PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
             PREFIX edm: <http://www.europeana.eu/schemas/edm/>
             PREFIX foaf: <http://xmlns.com/foaf/0.1/>
-```
+```  
 
-** En nu de Query **
+**En nu de Query**  
 De query is de zoektermen die we gebruiken om data op te halen. Je kunt verschillende dingen opzoeken. Mijn query is hier onder te lezen.
 ```sparql
 # Eerst geef je aan wat je van je query terug wil als je "*" gebruikt krijg je alle variabelen door die je in je query zoekt.
@@ -56,6 +56,10 @@ SELECT * WHERE {
 } limit 50
 ```
 
+  
+
+***
+  
 
 ### Meer lezen over de Sparql?
 Je kunt meer lezen over de SparQl in de datastory van Ivo: [NMVW data story](http://demo.netwerkdigitaalerfgoed.nl/stories/nmvw/)
