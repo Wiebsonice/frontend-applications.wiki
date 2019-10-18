@@ -36,12 +36,13 @@ De `Vue-router` heeft ook een handige manier om links in je app te genereren. Om
   
 Hoe ziet een `<router-link>` link er uit?
 ```html
-// Zo bouw je hem op, dus inplaats van href, gebruik je het "to=" attribuut.
+<!-- Zo bouw je hem op, dus inplaats van href, gebruik je het "to=" attribuut. -->
 <router-link to="the-data">The data</router-link>
 
-// De builder vertaalt dit naar het volgende op de pagina in je browser
+<!-- De builder vertaalt dit naar het volgende op de pagina in je browser -->
 <a href="#/the-data" class="router-link-exact-active router-link-active">The data</a>
-// Je ziet dus dat het "to" punt is veranderd naar een on page "href" link. Ook krijgt deze nog wat extra data mee, waar je bijvoorbeelt de actieve link kan highlighten.
+
+<!-- Je ziet dus dat het "to" punt is veranderd naar een on page "href" link. Ook krijgt deze nog wat extra data mee, waar je bijvoorbeelt de actieve link kan highlighten. -->
 ```
   
 ### Meer lezen over de router?
