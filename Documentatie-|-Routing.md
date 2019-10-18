@@ -31,7 +31,7 @@ export default new Router({
 
 ``` 
 
-### <router-link> atribuut
+### `<router-link>` Atribuut
 De `Vue-router` heeft ook een handige manier om links in je app te genereren. Omdat vue in basis een one page application is, is het linken in page. De router heeft een oplossing gemaakt om in app te linken. Op moment dat je een link maakt met `<router-link>` zorgt webpack er voor dat deze omgezet word in een `<a>` tag op de pagina. 
   
 Hoe ziet een `<router-link>` link er uit?
