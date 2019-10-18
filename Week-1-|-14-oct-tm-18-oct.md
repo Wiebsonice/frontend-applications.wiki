@@ -59,7 +59,7 @@ Na de pitch hadden we weer tijd om te werken aan de webapp. Tijdens tech had ik 
 
 
 ### SparQl presentatie
-Ivo gaf aan het einde van de dag weer een presentatie over de database en het schrijven van Querys om resultaten uit de database te krijgen. Het was een interessante presentatie omdat bijna iedereen uit de klas geen ervaring had met SparQl. Dus was het ook erg leerzaam. Ik wilde werken met boeddha beelden, maar liep al gelijk tegen een aantal dingen aan. Boeddha beelden zelf is geen categorie, maar tijdens het exporteren van mijn selectie op de website staan ze wel onder project type. Maar in de database hebben ze dit ook niet. Dus was ik naar Ivo gegaan en die heeft mij geholpen en gaf ook aan dat dit een beetje vreemd allemaal was. Meer lezen over mijn huidige SparQl Query kun je hier lezen [Documentatie - SparQl Query](#).
+Ivo gaf aan het einde van de dag weer een presentatie over de database en het schrijven van Querys om resultaten uit de database te krijgen. Het was een interessante presentatie omdat bijna iedereen uit de klas geen ervaring had met SparQl. Dus was het ook erg leerzaam. Ik wilde werken met boeddha beelden, maar liep al gelijk tegen een aantal dingen aan. Boeddha beelden zelf is geen categorie, maar tijdens het exporteren van mijn selectie op de website staan ze wel onder project type. Maar in de database hebben ze dit ook niet. Dus was ik naar Ivo gegaan en die heeft mij geholpen en gaf ook aan dat dit een beetje vreemd allemaal was. Meer lezen over mijn huidige SparQl Query kun je hier lezen [Documentatie - SparQl Query](https://github.com/Wiebsonice/frontend-applications/wiki/Documentatie-%7C-SparQl-Query).
 
 
 ## Donderdag 17-10
