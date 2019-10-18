@@ -4,14 +4,14 @@ De sprekers waren tevens onze contactpersonen als we gerichte vragen hadden over
 
 ### De sprekers
 * Cindy Zalm
-* 2e spreker
+* Peter Kraaijeeveld
 * Ivo Zandhuis
 
 ### Cindy Zalm
 Cindy is de geen die gezien kan worden als de opdrachtgever, Zij gaf een pitch over het museum en de opdracht. De opdracht was onderverdeeld in 2 cases die we konden kiezen. Bij elk presentatie moment geven we een presentatie aan haar.
 
-### 2e spreker
-De tweede spreker was -----, hij is de geen waar we vragen aan kunnen stellen ten opzichte van de collectie en hoe het opgeslagen word.
+### Peter Kraaijeeveld
+De tweede spreker was Peter, hij is de geen waar we vragen aan kunnen stellen ten opzichte van de collectie en hoe het opgeslagen word.
 
 ### Ivo Zandhuis
 Ivo is een ZZP-er die als externe bron er bij gehaald is en zich bezig houd met de database. Zo vertelde hij tijdens zijn presentatie hoe de database in elkaar zit en hoe er dingen gevonden kunnen worden. Zo gaf hij een korte inleiding over **SparQl**, de taal waar de database in geschreven is.
