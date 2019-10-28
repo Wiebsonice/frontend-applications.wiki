@@ -1,4 +1,8 @@
 ![week1](https://github.com/Wiebsonice/frontend-applications/blob/master/wiki-assets/week1.gif)
+
+***
+
+![maandag](https://github.com/Wiebsonice/frontend-applications/blob/master/wiki-assets/week1/maandag.png)
 ## Maandag 14-10
 De eerste dag begon om 9:20 bij het tropen museum. We hebben in de loop van de dag meerdere sprekers gehad die een uitleg gaven over de case. We gingen een opdracht maken voor het museum van volkenkunde. Er waren 3 sprekers in totaal die allemaal hun eigen expertise hebben.   
 De sprekers waren tevens onze contactpersonen als we gerichte vragen hadden over de case, de collectie en de database.
@@ -22,6 +26,8 @@ Ivo is een ZZP-er die als externe bron er bij gehaald is en zich bezig houd met 
 De eerste dag was een rustige inkomer met vooral uitleg over de case, database en collectie. Ook kregen wij aan het einde van de dag nog wat extra info over hoe het ID_tech er uit gaat zien.
 
 
+  
+![dinsdag](https://github.com/Wiebsonice/frontend-applications/blob/master/wiki-assets/week1/dinsdag.png)
 ## Dinsdag 15-10
 De tweede dag was gelijk op locatie, de locatie is het museum van volkenkunde in leiden. Dat is ook de locatie waar we de komende 6 weken gaan werken aan de case.
 
@@ -45,7 +51,8 @@ Verhaaltje
 ### Recap van de dag
 We begonnen dus met een korte recap over project tech die voor mij een korte maar welkome verfrissing was. Daarna moesten we een framework kiezen en er in het groepje onderzoek naar doen. Ik ben dus part of the **Vue** gang. Ik wilde voordat het het einde van de dag was per ze vue draaiend hebben op mijn pc. Meer hier over lezen kan op [#](Deze pagina - Hello world met Vue-CLI). Aan het einde van de dag werd nog een korte standup gedaan waar we de struikel punten en dingen die goed gingen moesten vertellen. Ook vertelde sommige over het concept van de app, mij concept valt op [Deze pagina te lezen - Boeddha's!](#).
 
-
+  
+![woensdag](https://github.com/Wiebsonice/frontend-applications/blob/master/wiki-assets/week1/woensdag.png)
 ## Woensdag 16-10
 Dinsdag was een spannende dag omdat we de eerste snelle pitch hadden met de opdrachtgever. Ook hadden we de mogelijkheid om verder te werken aan onze app en kregen we aan het einde van de dag een verdere uitleg over de database en SparQl van Ivo.
 
@@ -62,7 +69,8 @@ Na de pitch hadden we weer tijd om te werken aan de webapp. Tijdens tech had ik 
 ### SparQl presentatie
 Ivo gaf aan het einde van de dag weer een presentatie over de database en het schrijven van Querys om resultaten uit de database te krijgen. Het was een interessante presentatie omdat bijna iedereen uit de klas geen ervaring had met SparQl. Dus was het ook erg leerzaam. Ik wilde werken met boeddha beelden, maar liep al gelijk tegen een aantal dingen aan. Boeddha beelden zelf is geen categorie, maar tijdens het exporteren van mijn selectie op de website staan ze wel onder project type. Maar in de database hebben ze dit ook niet. Dus was ik naar Ivo gegaan en die heeft mij geholpen en gaf ook aan dat dit een beetje vreemd allemaal was. Meer lezen over mijn huidige SparQl Query kun je hier lezen [Documentatie - SparQl Query](https://github.com/Wiebsonice/frontend-applications/wiki/Documentatie-%7C-SparQl-Query).
 
-
+  
+![donderdag](https://github.com/Wiebsonice/frontend-applications/blob/master/wiki-assets/week1/donderdag.png)
 ## Donderdag 17-10
 Donderdag is de dag waarbij er vrij gewerkt kan worden. Al begon de dag wat hectisch door wat problemen met de treinen. Heb ik toch aardig wat dingen kunnen doen aan mijn app.
 
@@ -73,7 +81,9 @@ Ik heb als eerste me bezig gehouden met het ophalen van data. Met het voorbeeld 
 Bepaalde waarden die je binnen haalt uit de database zal niet gelijk zijn of werkend zijn. Zo liep ik tegen een probleem aan met de url van de afbeeldingen. Deze waren geformatteerd in een url die een `http` protocol had, en daar stonden geen foto's. Deze afbeeldingen waren wel te vinden op het `https` protocol. Dus ik moet voordat ik de data aan een data variabele assignd, deze bewerken en zo aanpassen dat de url wel werkt. Dit kan je doen met de `replace` functie.  
 
 Ook had ik de hoogte van de boeddha beelden nodig. Helaas was dit in 6 verschillende manieren gedefineerd. Dus ik moest al die prefixes ook bewerken voordat ik hem aan een data variabele assign. Meer over dit en de http fix voor de images zijn hier te lezen [Documentatie - Data bewerken clientside](https://github.com/Wiebsonice/frontend-applications/wiki/Documentatie-%7C-Data-bewerken-clientside).
-
+  
+  
+![vrijdag](https://github.com/Wiebsonice/frontend-applications/blob/master/wiki-assets/week1/vrijdag.png)
 ## Vrijdag 18-10
 De laatste vrijdag voor de vakantie, een relatief kort dagje omdat we rond 4 uur iets wilde gaan drinken in een cafe. Maar voordat het 4 uur was, moesten er nog wat dingen gebeuren. Zo waren er individuele feedback gesprekken met docenten. En voor mij zag de dag er redelijk eentonig uit, namelijk GitHub bijwerken. 
 
