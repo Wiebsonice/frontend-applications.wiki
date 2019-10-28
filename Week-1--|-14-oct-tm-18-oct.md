@@ -74,4 +74,27 @@ Bepaalde waarden die je binnen haalt uit de database zal niet gelijk zijn of wer
 Ook had ik de hoogte van de boeddha beelden nodig. Helaas was dit in 6 verschillende manieren gedefineerd. Dus ik moest al die prefixes ook bewerken voordat ik hem aan een data variabele assign. Meer over dit en de http fix voor de images zijn hier te lezen [Documentatie - Data bewerken clientside](https://github.com/Wiebsonice/frontend-applications/wiki/Documentatie-%7C-Data-bewerken-clientside).
 
 ## Vrijdag 18-10
-bla bla bla
+De laatste vrijdag voor de vakantie, een relatief kort dagje omdat we rond 4 uur iets wilde gaan drinken in een cafe. Maar voordat het 4 uur was, moesten er nog wat dingen gebeuren. Zo waren er individuele feedback gesprekken met docenten. En voor mij zag de dag er redelijk eentonig uit, namelijk GitHub bijwerken. 
+
+### Individuele Feedback
+Tijdens het feedback gesprek moest je uitleggen hoe ver je ongeveer bent, wat je nog wil doen en hoe de status is van je Github. Ik had mijn gesprek met Laurens, ik was redelijk ver met mijn github wiki, dit komt omdat ik tijdens project tech heb gemerkt dat het handig is om je wiki goed bij te houden. Ik had uitgelegd hoe ik de wiki heb ingedeeld, en deels laten zien.
+  
+**De feedback die ik kreeg:**  
+* Mijn Readme bijwerken en schrijven
+* Misschien uitleggen hoe mijn wiki er uit ziet
+* Goed dat ik mensen in m’n groepje help
+
+### En om 4... BIER
+Om 4 uur gingen we naar een kroeg om een borrel te doen met de klas. Dat was de eerste week alweer.
+  
+  
+  
+## Wat heb ik geleerd?
+* Het ophalen van data uit het endpoint
+* Een query schrijven met SparQl
+* Bewerken van een object in javascript
+* Soort van de basis van VueJs
+  
+Het was een leerzame week, waarbij de nadruk lag op het onderzoeken en bekend worden met VueJs en je concept een soort van uitwerken. Ik heb veel gewerkt met SparQl maar heb dit niet verder uitgewerkt toen ik rond de 600 resultaten kreeg.
+  
+Op naar [week 2](#) 
