@@ -1,3 +1,4 @@
+![week1](https://github.com/Wiebsonice/frontend-applications/blob/master/wiki-assets/week1.gif)
 ## Maandag 14-10
 De eerste dag begon om 9:20 bij het tropen museum. We hebben in de loop van de dag meerdere sprekers gehad die een uitleg gaven over de case. We gingen een opdracht maken voor het museum van volkenkunde. Er waren 3 sprekers in totaal die allemaal hun eigen expertise hebben.   
 De sprekers waren tevens onze contactpersonen als we gerichte vragen hadden over de case, de collectie en de database.
