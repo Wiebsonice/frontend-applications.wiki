@@ -1,4 +1,4 @@
-![Index-header](url)
+![Index-header](https://github.com/Wiebsonice/frontend-applications/blob/master/wiki-assets/wiki-index.png)
 ## Welcome op de frontend-applications wiki van de Buddha experience!
 De wiki is alsvolgd ingedeeld. Elke week heb ik een recap geschreven over de week, ingedeeld per dag. Daarin vertel ik wat er gedaan is en waar er meer te lezen valt over de onderwerpen die behandeld zijn die dagen. Ik heb belangrijke features of interessante dingen die ik geleerd heb ook gedocumenteerd in de wiki onder **Documentatie**. Ten slotte heb ik nog wat Legancy pagina's die ook betrekking hebben tot het project maar niet relevant zijn aan de andere 2 catagorieen. dit kun je vinden onder de **Legancy** kopjes.
 
