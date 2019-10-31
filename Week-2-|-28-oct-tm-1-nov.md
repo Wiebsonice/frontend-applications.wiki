@@ -23,7 +23,7 @@ De maandag was een rustige inkomer met vooral github werk, om voorbereidingen te
 Ik heb mij vooral bezig gehouden met een horizontale scroll waar ik de elementen ga inladen. Ik pas de hoogte van de elementen aan de hand van de ingevulde waarde aan, en er waren 2 gastsprekers van een bedrijf genaamd de voorhoede.
 
 ### De Horizontale scale
-Bij mijn concept had ik een horizontale scale nodig. De scale heeft alle buddha's op volgorde van klein naar groot. De objecten staan naast elkaar en zijn horizontaal scrollbar op de pagina. Bij mijn concept wilde ik dat de gebruiker zijn eigen lengte kan invoeren, zodat zijn lengte als meetstaaf kan worden gebruikt om de hoogte van de beelden te laten zien. Meer over deze implementatie kan op deze pagina [PAGINALINK](#).
+Bij mijn concept had ik een horizontale scale nodig. De scale heeft alle buddha's op volgorde van klein naar groot. De objecten staan naast elkaar en zijn horizontaal scrollbar op de pagina. Bij mijn concept wilde ik dat de gebruiker zijn eigen lengte kan invoeren, zodat zijn lengte als meetstaaf kan worden gebruikt om de hoogte van de beelden te laten zien. Meer over deze implementatie kan op deze pagina [Documentatie - Active scale](#).
 
 ### Gastcollege van de voorhoede
 Tijdens het hoorcollege werd verteld over het profijt van statische html serveren die gebuild uit een framework. Omdat steeds meer mensen op de wereld toegang hebben tot het internet is het belangrijk dat ook voor slechte netwerken of langzamere telefoons je website te optimaliseren. Ook werd er een kleinbeetje verteld over de verschillende frameworks.
@@ -34,13 +34,15 @@ Een dag die erg productief was voor me omdat ik erg goed opgang kwam met mijn co
 *** 
 ![woensdag](https://github.com/Wiebsonice/frontend-applications/blob/master/wiki-assets/week2/woensdag.png)
 ## Woensdag 30-10
-Woensdag heb ik gebruikt om in de ochtend mijn favicon te maken. Tevens heb ik de homepage aangemaakt met content blobs in andere componenten. Ik heb ook met states geprobeerd dit te bewerken. Aan het einde van de dag kregen we een uitleg over local storage, dit ga ik alleen niet gebruiken in de app.
+Woensdag heb ik gebruikt om in de ochtend mijn favicon te maken. Tevens heb ik de homepage aangemaakt met content blobs in andere componenten. Ik heb ook met states geprobeerd dit te bewerken. Aan het einde van de dag kregen we een uitleg over local storage, dit ga ik alleen niet gebruiken in de app. Ook heb ik gezorgd dat als de gebruiker op een buddha klikt hij meer informatie krijgt over de geklikte boeddha.
 
 ### De Favicon
+Een favicon is het icoontje wat zichtbaar is in de tab van je browser, en ook als de pagina opgeslagen word onder favorieten. Dit was altijd een `favicon.ico` bestand, maar tegenwoordig is meer toegestaan. Ik heb een generator gebruikt die de favicons voor je genereert aan de hand van een `.png` afbeelding die ik upload. De generator die ik gebruik is te vinden op [Favicon.io](https://favicon.io/)
 
 ### Dynamic components 
+Het speciale van een framework is het gebruiken van componenten om zo modulair te werken. Op de pagina van de boeddha's heb ik meerdere titels van boeddha's en een stukje er over. Dit laat ik via een data object in op een component die ik zo maar 1x hoef te stijlen. Tevens kan ik deze daardoor ook vaker gebruiken. Meer over deze feature is te lezen op deze pagina [Documentatie - Dynamic Components](#)
 
-
+### Dynamic highlighter
  
 ***  
 ![donderdag](https://github.com/Wiebsonice/frontend-applications/blob/master/wiki-assets/week2/donderdag.png)
@@ -49,10 +51,10 @@ Donderdag heb ik de laatste puntjes op de i gezet. Zo heb ik de boeddha page uit
 
 ### NPM js library packages
 **Typed.js**  
-dsfdsfd
+Omdat de doelgroep van mijn concept kinderen is, heb ik geprobeerd om de website wat leuker/speelser te maken door deze te annimeren. Een van de dingen die ik gebruikt is een javascript library genaamd `Typed.js`. Deze library zorgt er voor dat text die in een string geplaatst word live getypt word. Waardoor je dus op 1 stukje van je website meer kan laten zien, en het geeft een leuk speels effect. Meer over deze feature is te vinden op deze pagina [Documentatie - Typed.js](#)
   
 **vue-visability-checker**  
-sdsd
+Omdat ik de pagina toch wat speelser wil maken heb ik ook bedacht om elementen over de buddha in te laden. Hiervoor heb ik een NPM pakketje gebruikt die het makkelijker maakt om te kijken of een element in de viewport zichtbaar is. Hoe ik deze heb geimplementeerd is te zien op deze pagina [Documentatie - Visability Checker](#)
 
 *** 
 ![vrijdag](https://github.com/Wiebsonice/frontend-applications/blob/master/wiki-assets/week2/vrijdag.png)
