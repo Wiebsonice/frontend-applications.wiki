@@ -10,6 +10,9 @@
 * [Data ophalen en gebruiken](https://github.com/Wiebsonice/frontend-applications/wiki/Documentatie-%7C-Data-ophalen-en-gebruiken)
 * [Data bewerken clientside](https://github.com/Wiebsonice/frontend-applications/wiki/Documentatie-%7C-Data-bewerken-clientside)
 * [Active scale](https://github.com/Wiebsonice/frontend-applications/wiki/Documentatie-%7C-Active-scale)
+* [Dynamic components](https://github.com/Wiebsonice/frontend-applications/wiki/Documentatie-%7C-Dynamic-Components)
+* [Typed.js](https://github.com/Wiebsonice/frontend-applications/wiki/Documentatie-%7C-Typed.js)
+* [Visability checker](https://github.com/Wiebsonice/frontend-applications/wiki/Documentatie-%7C-Visability-Checker)
 
 ### Legancy
-* [Condept Boeddha's](#)
+* [Condept Boeddha's](https://github.com/Wiebsonice/frontend-applications/wiki/De-Boeddha-experience)
