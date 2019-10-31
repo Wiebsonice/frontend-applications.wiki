@@ -2,6 +2,7 @@
 
 ### Week overzicht
 * [Week 1](https://github.com/Wiebsonice/frontend-applications/wiki/Week-1--%7C-14-oct-tm-18-oct)
+* [Week 2](https://github.com/Wiebsonice/frontend-applications/wiki/Week-2-%7C-28-oct-tm-1-nov)
 
 ### Documentatie
 * [Routing](https://github.com/Wiebsonice/frontend-applications/wiki/Documentatie-%7C-Routing)
