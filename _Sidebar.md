@@ -1,4 +1,5 @@
 ## Index
+* [Home](https://github.com/Wiebsonice/frontend-applications/wiki/Home/)
 
 ### Week overzicht
 * [Week 1](https://github.com/Wiebsonice/frontend-applications/wiki/Week-1--%7C-14-oct-tm-18-oct)
