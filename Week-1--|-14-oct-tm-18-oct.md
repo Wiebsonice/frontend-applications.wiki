@@ -46,11 +46,11 @@ De klas werd ingedeeld in groepjes, elk groepje heeft een ander Framework toegew
 * Het is vergeleken met de Angular en React het lichtste Framework wat er is.
 
 ### Wat is een javascript framework?
-Verhaaltje
+Voor het ontwikkelen van geavanceerde webapplicaties met veel intelligentie aan de voorkant moet een developer aardig wat code schrijven. Deze code moet onderhoudbaar zijn en makkelijk aan te passen. Een goed JavaScript framework zorgt voor structuur in een applicatie wat uiteindelijk resulteert in snellere — en goedkopere — ontwikkeling van een webapplicatie. Ook het beheer van geavanceerde JavaScript applicaties wordt eenvoudiger met behulp van een framework.
 
 
 ### Recap van de dag
-We begonnen dus met een korte recap over project tech die voor mij een korte maar welkome verfrissing was. Daarna moesten we een framework kiezen en er in het groepje onderzoek naar doen. Ik ben dus part of the **Vue** gang. Ik wilde voordat het het einde van de dag was per ze vue draaiend hebben op mijn pc. Meer hier over lezen kan op [#](Deze pagina - Hello world met Vue-CLI). Aan het einde van de dag werd nog een korte standup gedaan waar we de struikel punten en dingen die goed gingen moesten vertellen. Ook vertelde sommige over het concept van de app, mij concept valt op [Deze pagina te lezen - Boeddha's!](#).
+We begonnen dus met een korte recap over project tech die voor mij een korte maar welkome verfrissing was. Daarna moesten we een framework kiezen en er in het groepje onderzoek naar doen. Ik ben dus part of the **Vue** gang. Ik wilde voordat het het einde van de dag was per ze vue draaiend hebben op mijn pc. Meer hier over lezen kan op [#](Deze pagina - Hello world met Vue-CLI). Aan het einde van de dag werd nog een korte standup gedaan waar we de struikel punten en dingen die goed gingen moesten vertellen. Ook vertelde sommige over het concept van de app, mij concept valt op [Deze pagina te lezen - Boeddha's!](https://github.com/Wiebsonice/frontend-applications/wiki/De-Boeddha-experience).
 
   
 *** 
@@ -59,7 +59,7 @@ We begonnen dus met een korte recap over project tech die voor mij een korte maa
 Dinsdag was een spannende dag omdat we de eerste snelle pitch hadden met de opdrachtgever. Ook hadden we de mogelijkheid om verder te werken aan onze app en kregen we aan het einde van de dag een verdere uitleg over de database en SparQl van Ivo.
 
 ### De Pitch
-De pitches waren korte presentaties waar je globaal het idee aan de opdrachtgever uitlegde. Mijn concept ging over Boeddhas, en ik wilde iets doen met de lengte van een buddha. De lengte van de boeddha wil ik op een interactieve manier naast elkaar plaatsen zodat de gebruiker er horizontaal doorheen kan scrollen. Hij kan dan een reference point nemen in de vorm van een boeddha of zijn eigen lengte. Dit had ik gekozen omdat ik het leuk vond om iets vertaalbaars te maken voor in het museum. Een fysieke versie van mijn digitale versie. Meer over mijn concept is te lezen op [Deze pagina te lezen - Boeddha's!](#).
+De pitches waren korte presentaties waar je globaal het idee aan de opdrachtgever uitlegde. Mijn concept ging over Boeddhas, en ik wilde iets doen met de lengte van een buddha. De lengte van de boeddha wil ik op een interactieve manier naast elkaar plaatsen zodat de gebruiker er horizontaal doorheen kan scrollen. Hij kan dan een reference point nemen in de vorm van een boeddha of zijn eigen lengte. Dit had ik gekozen omdat ik het leuk vond om iets vertaalbaars te maken voor in het museum. Een fysieke versie van mijn digitale versie. Meer over mijn concept is te lezen op [Deze pagina te lezen - Boeddha's!](https://github.com/Wiebsonice/frontend-applications/wiki/De-Boeddha-experience).
 
   Ik kreeg als feedback dat het misschien leuk was om iets informatief te maken over wat een boeddha betekent, wat zijn buik betekent enz. Ik ga dus waarschijnlijk een pagina maken waar ik de gebruiker informeer over de betekenis van de boeddha.
 
