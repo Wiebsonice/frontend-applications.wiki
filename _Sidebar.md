@@ -9,6 +9,7 @@
 * [Sparql Query](https://github.com/Wiebsonice/frontend-applications/wiki/Documentatie-%7C-SparQl-Query)
 * [Data ophalen en gebruiken](https://github.com/Wiebsonice/frontend-applications/wiki/Documentatie-%7C-Data-ophalen-en-gebruiken)
 * [Data bewerken clientside](https://github.com/Wiebsonice/frontend-applications/wiki/Documentatie-%7C-Data-bewerken-clientside)
+* [Active scale](https://github.com/Wiebsonice/frontend-applications/wiki/Documentatie-%7C-Active-scale)
 
 ### Legancy
 * [Condept Boeddha's](#)
