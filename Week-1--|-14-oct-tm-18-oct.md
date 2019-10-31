@@ -112,4 +112,4 @@ Om 4 uur gingen we naar een kroeg om een borrel te doen met de klas. Dat was de 
   
 Het was een leerzame week, waarbij de nadruk lag op het onderzoeken en bekend worden met VueJs en je concept een soort van uitwerken. Ik heb veel gewerkt met SparQl maar heb dit niet verder uitgewerkt toen ik rond de 600 resultaten kreeg.
   
-Op naar [week 2](#) 
+Op naar [week 2](https://github.com/Wiebsonice/frontend-applications/wiki/Week-2-%7C-28-oct-tm-1-nov) 
