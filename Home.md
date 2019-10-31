@@ -18,3 +18,4 @@ De wiki is alsvolgd ingedeeld. Elke week heb ik een recap geschreven over de wee
 
 ### Legancy
 * [Condept Boeddha's](https://github.com/Wiebsonice/frontend-applications/wiki/De-Boeddha-experience)
+* [De Webapp](https://buddha-experience.netlify.com/#/)
