@@ -1,1 +1,3 @@
-lees dit dan gek
+Het concept is gemaakt voor jonge kinderen. Toen ik door het tropen museum liep viel het me op dat ze veel interactieve dingen hadden bij elke tentoonstelling. Dit zette me aan het denken, hoe bedenk ik een leuk concept, wat sowel digitaal, als analoog gelijk inzetbaar is en te snappen is voor kinderen.
+
+Er zijn veel dingen aan een boeddha die een speciale betekenis hebben, maar voor kinderen is dit alleen relevant als het simpel en kort word uitgelegd. Daarom laat ik de kinderen zichzelf vergelijken met de boeddha's. Dit doe ik met de lengte, het idee is dat mensen op de website met hun eigen lengte zichzelf kunnen vergelijken met de boeddha's. En in musea dit kunnen doen met hun eigen lengte. Daarmee trek je de aandacht van het kind, en kun je langzaam weetjes geven over wat een boeddha betekent, en wat zijn karaterestieken betekenen.
