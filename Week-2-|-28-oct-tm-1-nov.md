@@ -60,4 +60,22 @@ Omdat ik de pagina toch wat speelser wil maken heb ik ook bedacht om elementen o
 ![vrijdag](https://github.com/Wiebsonice/frontend-applications/blob/master/wiki-assets/week2/vrijdag.png)
 ## Vrijdag 1-11
   
- 
+
+
+
+
+***
+# Reflectie van Opdracht 1
+Ik ben aan deze weken gestart met eigenlijk 0 ervaring over frameworks. Ik had voordat we de keuzen gemaakt hadden wel een beetje gekeken welke frameworks mij het meest aanspreken. Ik was best blij dat ik met VueJs aan de gang mocht omdat het niet geallieerd is aan een groot bedrijf maar een ex-google employee. Dit heeft voor mij een soort vertrouwen dat de ontwikkelaar wat critischer is op de manier waar google dingen op doet.
+
+### vue
+Ik heb van vue veel geleerd, ik snap nu hoe je componenten kan inladen en data kan gebruiken. Ik heb het gevoeld dat ik qua states nog wel redelijk wel wat kan leren, al heb ik wel al wat gewerkt met de states. Eerst was ik verbaast over wat vue eigenlijk allemaal voor je doet. Ik heb het gevoel dat het vue kwartje toch wel redelijk gevallen is voor me. 
+
+### Wat viel me op aan vue?
+Ik vond het tof om te zien dat vue eigenlijk voor kleinere projecten is, vergeleken met Agular, wat vaak als enterprice software gezien word. Vue is dus eigenlijk de ideale oplossing voor dit probleem. Je kunt het zo uitgebreid samenstellen, als je wil. zelfs als je alleen een enkel component op je statische website wil zou dat kunnen.
+
+### Waar heb ik het meest van geleerd?
+Ik heb denk ik wel de basis van het framework geleerd, al valt er nog wel wat kennis te winnen bij de states. Ook heb ik gemerkt dat ik mijn vanilla javascript redelijk in orde heb, maar heb ik ook gemerkt dat ik met string manipulatie nog redelijk wat te winnen valt.
+
+### Datavis next?
+Ik heb wel een soort data visualisatie gemaakt, zonder dat dat eigenlijk mijn doel was. Maar ik heb wel honger gekregen voor meer, en kijk dus echt uit naar de aankomende weken. 
